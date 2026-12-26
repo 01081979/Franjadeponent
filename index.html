@@ -1,18 +1,29 @@
 <!doctype html>
 <html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Franja de Ponent</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#25231f;background:#f6f3ed}a{color:inherit;text-decoration:none}.hero{min-height:100vh;min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:space-between;color:white;isolation:isolate;background:linear-gradient(180deg,#555b65 0%,#b88470 32%,#e9ad70 53%,#c16b45 67%,#40362e 100%);overflow:hidden}.landscape{position:absolute;inset:0;width:100%;height:100%;z-index:-1;object-fit:cover}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.26),transparent 30%,transparent 55%,rgba(0,0,0,.55))}header{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 3%;flex-wrap:wrap}.brand{font-size:clamp(26px,3vw,44px);letter-spacing:-1.6px;font-weight:500}nav{display:flex;gap:clamp(16px,2.4vw,40px);align-items:center;flex-wrap:wrap}nav a{font-size:16px;font-weight:600;padding:8px 0;border-bottom:1px solid transparent}nav a:hover,nav a:focus-visible{border-color:white}.intro{padding:32px 3% 42px;max-width:620px}.intro h1{font-size:clamp(28px,4vw,58px);line-height:1.08;letter-spacing:-1.5px;margin:0 0 16px}.intro p{font-size:clamp(16px,1.4vw,21px);line-height:1.5;margin:0 0 24px}.pill{display:inline-block;border:1px solid #ffffff99;border-radius:30px;padding:12px 22px;background:#ffffff20;font-weight:600}.section{padding:64px 6%;border-bottom:1px solid #d6cfc3}.section h2{font-size:clamp(28px,4vw,48px);font-weight:500;margin:0 0 16px}.section p{line-height:1.6;max-width:680px}a:focus-visible{outline:2px solid currentColor;outline-offset:5px}@media(max-width:650px){header{padding:20px;align-items:flex-start;gap:12px}nav{gap:14px}nav a{font-size:14px}.intro{padding:24px 20px 36px}}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#241d20;color:white}a{color:inherit}button{font:inherit;cursor:pointer;color:inherit}.hero{height:100vh;height:100svh;min-height:320px;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(180deg,#60414b 0%,#a65350 30%,#e28a59 53%,#bc5745 65%,#332329 100%)}.landscape{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.24),transparent 30%,transparent 55%,rgba(0,0,0,.55))}header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 3%}.brand{font-size:clamp(28px,3.2vw,48px);font-weight:500;letter-spacing:-1.5px;text-decoration:none}nav{display:flex;gap:12px;flex-wrap:wrap}nav button,.close{border:1px solid #ffffff85;background:#20151b33;border-radius:28px;padding:12px 22px;font-size:18px;font-weight:600}button:hover,button:focus-visible{background:#ffffff35}a:focus-visible,button:focus-visible{outline:2px solid white;outline-offset:4px}.quote{padding:24px 3% 5vh;max-width:950px}.quote p{font-size:clamp(22px,3vw,44px);line-height:1.25;margin:0 0 12px;font-weight:400}.quote small{font-size:16px;letter-spacing:.04em}.quote small:empty{display:none}dialog{border:1px solid #ffffff55;border-radius:18px;background:#30252a;color:white;width:min(650px,92vw);max-height:85svh;padding:30px}dialog::backdrop{background:#0009}dialog h1{font-size:32px;margin:0 0 18px}dialog p{line-height:1.6}.close{font-size:15px;margin-top:16px}@media(max-width:650px){header{align-items:flex-start;flex-direction:column;padding:20px}nav{gap:8px}nav button{font-size:15px;padding:10px 15px}.quote{padding:20px 20px 5vh}}
 </style></head><body>
-<section class="hero" id="inici">
+<main class="hero" id="inici">
 <svg class="landscape" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="land" x2="0" y2="1"><stop stop-color="#343c39"/><stop offset="1" stop-color="#191e1c"/></linearGradient></defs>
 <path fill="#996d60" d="M0 520L90 496 160 500 235 468 330 481 420 450 520 470 610 454 710 475 810 447 900 461 1010 437 1110 460 1230 448 1340 470 1440 451V800H0Z"/>
 <path fill="#61534b" d="M0 550L110 524 240 539 350 505 460 521 570 497 680 510 760 491 860 520 980 490 1080 509 1190 487 1320 507 1440 492V800H0Z"/>
 <path fill="url(#land)" d="M0 584L100 564 200 578 280 550 350 559 450 544 560 563 650 548 760 570 850 551 960 559 1050 540 1150 556 1260 538 1360 554 1440 545V800H0Z"/>
 </svg>
-<header><a class="brand" href="#inici">Franja de Ponent</a><nav aria-label="Menú principal"><a href="#associacions">Associacions</a><a href="#articles">Articles</a><a href="#projecte">El projecte</a></nav></header>
-<div class="intro"><h1>La Franja, el territori i la seua gent</h1><p>Un espai per conèixer les associacions de la Franja i donar veu als articles i les reflexions sobre el territori.</p><a class="pill" href="#associacions">Explora el directori ↓</a></div>
-</section>
-<section class="section" id="associacions"><h2>Associacions</h2><p>Directori d'entitats de la Franja de Ponent. Pròximament hi incorporarem les primeres associacions.</p></section>
-<section class="section" id="articles"><h2>Articles</h2><p>Un espai per a articles, reflexions i veus del territori.</p></section>
-<section class="section" id="projecte"><h2>El projecte</h2><p>Franja de Ponent és un espai de visibilització del teixit associatiu i de difusió d'articles sobre la Franja.</p><a href="#inici">↑ Tornar a l'inici</a></section>
-</body></html>
+<header><a class="brand" href="#inici">Franja de Ponent</a><nav aria-label="Menú principal"><button data-open="projecte">Projecte</button><button data-open="associacions">Associacions</button><button data-open="articles">Articles</button></nav></header>
+<div class="quote" aria-live="polite"><p id="quote">La Franja, el territori i la seua gent.</p><small id="author"></small></div>
+</main>
+<dialog id="projecte"><h1>Projecte</h1><p>Un espai per donar visibilitat al teixit associatiu i a les veus de la Franja de Ponent.</p><button class="close">Tancar</button></dialog>
+<dialog id="associacions"><h1>Associacions</h1><p>Directori d'entitats de la Franja de Ponent. Pròximament hi incorporarem les primeres associacions.</p><button class="close">Tancar</button></dialog>
+<dialog id="articles"><h1>Articles</h1><p>Articles i reflexions sobre la Franja de Ponent. Pròximament hi incorporarem els primers textos.</p><button class="close">Tancar</button></dialog>
+<script>
+const frases = [
+ // Afegiu-hi citacions verificades amb autor i font.
+ // Exemple de format: {text: "Citació", autor: "Autor, obra"}
+];
+let i=0;
+function canviaFrase(){if(!frases.length)return;const f=frases[i%frases.length];document.getElementById('quote').textContent='«'+f.text+'»';document.getElementById('author').textContent=f.autor;i++;}
+if(frases.length){canviaFrase();setInterval(canviaFrase,60000);}
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.open).showModal()));
+document.querySelectorAll('.close').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));
+</script></body></html>
