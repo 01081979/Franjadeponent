@@ -112,7 +112,7 @@ function canviaFrase(){
  i++;
 }
 canviaFrase();
-setInterval(canviaFrase,10000);
+setInterval(canviaFrase,15000);
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const d=document.getElementById(b.dataset.open);d.showModal();requestAnimationFrame(()=>{d.scrollTop=0;});}));
 document.querySelectorAll('.close').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}}));
