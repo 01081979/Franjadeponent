@@ -54,21 +54,21 @@
 <dialog id="articles"><h1>Veus <small lang="en">Voices</small></h1><p>Un espai per donar veu a la gent de la Franja de Ponent.</p><button class="close">Tancar</button></dialog>
 <script>
 const frases = [
+ {text: "Em faltava el lligam íntim amb l'eina… Poder escriure en la meva pròpia llengua va ser definitiu.", autor: "— Jesús Moncada"},
  {text: "Quan no quedarà res, només ermes les terres, sec el mar, quedarà la paraula. Quedarà.", autor: "— Desideri Lombarte"},
  {text: "La llengua que parlem és clara i forta, i és dolça si convé, i és falaguera; i és jove com un brot de primavera, i és vella com l’hivern, i no està morta.", autor: "— Desideri Lombarte"},
- {text: "Vam explicar que el que es parlava a Fraga era una parla, no una llengua; que la llengua que parlàvem era la catalana.", autor: "— Josep Galan"},
  {text: "De ser el lloc del domini lingüístic on més s’enraona l’idioma va passant a ser un dels que any rere any ho deixa de fer amb la mateixa intensitat.", autor: "— Mercè Ibarz"},
- {text: "Em faltava el lligam íntim amb l'eina… Poder escriure en la meva pròpia llengua va ser definitiu.", autor: "— Jesús Moncada"},
- {text: "L'única solució és assegurar la vitalitat del català a la Franja de Ponent fent-lo oficial.", autor: "— Marcel Pena Zanuy"},
- {text: "Un diari digital que té la voluntat de normalitzar i vertebrar les comarques que integren la Franja de Ponent i també té la vocació de fer-ho en la llengua autòctona de les nostres terres.", autor: "— Àngel Soro"}
+ {text: "Quan un parlant renuncia a la pròpia llengua no està renunciant tan sols a un vehicle de comunicació, ni tampoc únicament a un senyal d’identitat; està renunciant al sistema que li ha fornit una visió del món i per mitjà del qual ha estructurat aquesta mateixa visió.", autor: "— Carme Junyent"},
+ {text: "Si no mos estimem la nostra llengua, no mos respectaran i tindrem los dies comptats com a poble.", autor: "— Josep Galan"}
 ];
-let i=0;
+let i=Math.floor(Math.random()*frases.length);
 function canviaFrase(){
  const f=frases[i%frases.length];
  document.getElementById('quote').textContent='«'+f.text+'»';
  document.getElementById('author').textContent=f.autor;
  i++;
 }
+canviaFrase();
 setInterval(canviaFrase,10000);
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.open).showModal()));
 document.querySelectorAll('.close').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
